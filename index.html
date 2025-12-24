@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ОБО МНЕ</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+  <header>
+    <h1>Ситникова Элеонора</h1>
+    <nav>
+      <a href="#about">Обо мне</a> |
+      <a href="#interests">Интересы</a> |
+      <a href="#goals">Цели</a> |
+      <a href="#skills">Навыки</a> |
+      <a href="#contacts">Контакты</a> |
+      <a href="projects.html">Мои проекты</a>
+    </nav>
+  </header>
+  <!-- MAIN -->
+  <main>
+    <!-- ABOUT -->
+    <article id="about">
+      <h2>Обо мне</h2>
+    <p>Мне 16 лет, я учусь в 10 классе.</p>
+    <p>Я живу в городе Алматы.</p>
+    <p>Я увлекаюсь <em>программированием</em> и хочу стать <strong>программистом</strong> в будущем.</p> <br>
+    <img src="lotus.jpeg" alt="Lotus" width="300">
+    </article>
+    <hr>
+    <!-- INTERESTS -->
+    <article id="interests">
+    <h2>Мои интересы</h2>
+    <div class="content-container">
+    <ul>
+      <li>Я люблю рисовать, это моё хобби.</li>
+      <li>Я люблю смотреть фильмы жанра <em>триллер</em>.</li>
+      <li>Я люблю слушать музыку, особенно альтернативу, электронику и <strong>метал</strong>.</li>
+    </ul>
+    </div>
+    </article>
+    <hr>
+    <!-- GOALS -->
+    <article id="goals">
+    <h2>Мои цели</h2>
+    <div class="content-container">
+    <ol>
+      <li>Я хочу обучиться вёрстке.</li>
+      <li>Я хочу стать <strong>Senior</strong> разработчиком.</li>
+      <li>Я хочу купить собственную квартиру.</li>
+    </ol>
+    </div>
+    </article>
+    <hr>
+    <!-- SKILLS -->
+    <article id="skills">
+    <h2>Мои навыки</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Навык</th>
+          <th>Уровень</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Рисование</td>
+          <td>Продвинутый</td>
+        </tr>
+        <tr>
+          <td>HTML</td>
+          <td>Начальный</td>
+        </tr>
+        <tr>
+          <td>CSS</td>
+          <td>Начальный</td>
+        </tr>
+      </tbody>
+    </table>
+    </article>
+    <hr>
+    <!-- CONTACTS -->
+    <article id="contacts">
+      <h2>Связаться со мной</h2>
+      <form action="send-form" method="post">
+        <label for="name">Имя:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="message">Сообщение:</label>
+        <textarea id="message" name="message"></textarea>
+        <br>
+        <button type="submit">Отправить</button>
+        <button type="reset">Очистить</button>
+      </form>
+    </article>
+  </main>
+  <br>
+  <!-- FOOTER -->
+  <footer>
+    <a href="https://github.com/w9engel">My Github</a> <br>
+    <a href="projects.html">К проектам</a>
+  </footer>
+  </body>
+</html>
